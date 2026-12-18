@@ -6,7 +6,7 @@ Este plugin para WordPress permite bloquear atualizações de plugins específic
 
 ## Recursos
 
-- **Interface Administrativa:** Adiciona uma página no menu "Configurações" para gerenciar os plugins que terão suas atualizações bloqueadas.
+- **Interface Administrativa:** Adiciona uma página de menu de nível superior ("Bloquear Atualizações") para gerenciar os plugins que terão suas atualizações bloqueadas.
 - **Listagem de Plugins:** Exibe todos os plugins instalados, permitindo selecionar facilmente quais serão bloqueados.
 - **Integração com o WordPress:** Utiliza funções nativas para registrar configurações e filtrar atualizações.
 - **Segurança:** Evita acesso direto aos arquivos do plugin.
@@ -23,7 +23,7 @@ Este plugin para WordPress permite bloquear atualizações de plugins específic
    - Vá em **Plugins > Plugins Instalados** e ative o plugin "Bloqueador de Atualizações de Plugins com Interface".
 
 3. **Configuração:**  
-   - Após ativar, acesse o menu **Bloquear Atualizações** (localizado em "Configurações").
+   - Após ativar, acesse o menu **Bloquear Atualizações** (item de nível superior no menu lateral).
    - Marque os plugins que deseja bloquear e salve as alterações.
 
 ---
@@ -31,7 +31,7 @@ Este plugin para WordPress permite bloquear atualizações de plugins específic
 ## Como Funciona
 
 - **Registro da Página de Configurações:**  
-  O plugin adiciona uma nova página no menu de configurações do WordPress, onde são listados todos os plugins instalados.
+  O plugin adiciona uma nova página no menu lateral do WordPress, onde são listados todos os plugins instalados.
   
 - **Listagem de Plugins:**  
   Utiliza a função `get_plugins()` para carregar a lista de plugins disponíveis.
