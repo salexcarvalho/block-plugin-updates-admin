@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Bloqueador de Atualizações de Plugins com Interface
- * Plugin URI:        https://github.com/salexcarvalho/Bloqueador-de-Atualiza-es-de-Plugins-com-Interface
+ * Plugin URI:        https://github.com/salexcarvalho/block-plugin-updates-admin
  * Description:       Lets administrators block updates of selected plugins through an admin screen.
  * Version:           1.0
  * Requires at least: 5.0
